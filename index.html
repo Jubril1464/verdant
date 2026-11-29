@@ -21,6 +21,7 @@
       href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
     />
     <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
     <header class="header-container">
@@ -29,16 +30,24 @@
           <div class="logo"></div>
           <h2 class="logo-text">Verdant</h2>
         </div>
-
+ 
         <nav>
           <ul class="nav-lists">
+            <button class="sidebar-close">
+              <i class="ph ph-x"></i>
+            </button>
             <li class="nav-item"><a href="">Shop</a></li>
             <li class="nav-item"><a href="">Our Farms</a></li>
             <li class="nav-item"><a href="">Recipes</a></li>
             <li class="nav-item"><a href="">Membership</a></li>
+            
           </ul>
         </nav>
       </div>
+
+      <button class="sidebar-trigger">
+        <i class="ph ph-list"></i>
+      </button>
       <div class="header-group-2">
         <input
           type="text"
@@ -175,7 +184,7 @@
         </div>
         <div class="aisels-card">
           <img src="assets/lavender-and-eucalyptus-bouquet.png" alt="" />
-          <div class="aisels-card-content">   
+          <div class="aisels-card-content">
             <h4 class="card-name">Produce</h4>
             <p class="card-stock">124 items</p>
           </div>
@@ -222,6 +231,90 @@
             <p>
               E-bike couriers on 2-hour windows. Track from field to front step.
             </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Weekly picks -->
+
+    <section class="weekly-picks">
+      <div class="weekly-picks-header">
+        <div>
+          <p class="weekly-picks-subheading">This week's picks</p>
+          <h3 class="weekly-picks-heading">Fresh off the truck</h3>
+        </div>
+        <div class="weekly-picks-filters">
+          <button class="filter-button active">All</button>
+          <button class="filter-button">Veggies</button>
+          <button class="filter-button">Bakery</button>
+          <button class="filter-button">Dairy</button>
+        </div>
+      </div>
+
+      <div class="weekly-picks-cards-wrapper">
+        <div class="product-card">
+          <div class="product-card-image">
+            <img src="assets/red-yellow-pepper.png" alt="Heirloom tomatoes" />
+            <span class="product-card-tag">Peak season</span>
+          </div>
+          <div class="product-card-content">
+            <h4 class="product-name">Heirloom Tomatoes</h4>
+            <p class="product-source">Stone Hollow · 12mi</p>
+            <div class="product-card-footer">
+              <p class="product-price">$4.20 /lb</p>
+              <button class="add-button" aria-label="Add to basket">
+                <i class="ph ph-plus"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-card-image">
+            <img src="assets/sliced-sourdough.png" alt="Sourdough loaf" />
+            <span class="product-card-tag">Baked today</span>
+          </div>
+          <div class="product-card-content">
+            <h4 class="product-name">Sourdough Loaf</h4>
+            <p class="product-source">Juniper Bakery · baked 6am</p>
+            <div class="product-card-footer">
+              <p class="product-price">$7.50</p>
+              <button class="add-button" aria-label="Add to basket">
+                <i class="ph ph-plus"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-card-image">
+            <img src="assets/eggs.png" alt="Carton of pasture eggs" />
+            <span class="product-card-tag">Pasture-raised</span>
+          </div>
+          <div class="product-card-content">
+            <h4 class="product-name">Pasture Eggs, dozen</h4>
+            <p class="product-source">Clover Fold · 28mi</p>
+            <div class="product-card-footer">
+              <p class="product-price">$6.90</p>
+              <button class="add-button" aria-label="Add to basket">
+                <i class="ph ph-plus"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-card-image">
+            <img src="assets/honey.png" alt="Jar of wildflower honey" />
+            <span class="product-card-tag">Small batch</span>
+          </div>
+          <div class="product-card-content">
+            <h4 class="product-name">Wildflower Honey</h4>
+            <p class="product-source">Beelove · raw &amp; unfiltered</p>
+            <div class="product-card-footer">
+              <p class="product-price">$11.00</p>
+              <button class="add-button" aria-label="Add to basket">
+                <i class="ph ph-plus"></i>
+              </button>
+            </div>
           </div>
         </div>
       </div>
